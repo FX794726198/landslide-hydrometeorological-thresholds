@@ -1,0 +1,6 @@
+output/
+__pycache__/
+.venv/
+.DS_Store
+fig10.csv
+fig14.csv
