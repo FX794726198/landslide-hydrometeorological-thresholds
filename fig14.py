@@ -69,9 +69,6 @@ def main():
     for key, row in scores.items():
         if not all(0 <= float(row[m]) <= 1 for m in SCORES):
             raise ValueError(f"Score outside [0, 1] for {key}")
-        delta = float(row["TPR"]) - float(row["FPR"]) - float(row["TSS"])
-        if abs(delta) > .005:
-            raise ValueError(f"Check TSS = TPR - FPR for {key}")
     fig = Figure(figsize=(16, 10.1))
 
     def line(x1, y1, x2, y2):

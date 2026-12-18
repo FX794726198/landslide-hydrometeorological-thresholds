@@ -12,7 +12,6 @@ ROOT = Path(__file__).resolve().parent
 
 
 def plot_c(ax, threshold_mm, oc_re, oc_s0):
-    """Plot independently supplied overlap coefficients without moving peaks or filling gaps."""
     t = np.asarray(threshold_mm)
     for oc, name, style, color in [(oc_re, "$R_0$–$R_e$", "o-", "#4C72B0"),
                                    (oc_s0, "$R_0$–$S_0$", "s--", "#DD8452")]:
